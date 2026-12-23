@@ -1,0 +1,9 @@
+{
+  "target": "192.168.159.129",
+  "port_range": [1, 1000],
+  "open_ports": [22, 80],
+  "total_scanned": 1000,
+  "elapsed_sec": 0.28,
+  "workers": 200,
+  "scanned_at": "2026-12-23T16:34:00"
+}

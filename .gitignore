@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+/ports.json
+/less*.json
+/output*.json
